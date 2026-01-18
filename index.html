@@ -1,0 +1,75 @@
+<html>
+    <head>
+       <title>Factorial app by vanshika </title>
+       <style>
+          *{font-size:50px; text-align:center;}
+          body{background-color:darkblue;}
+       </style>
+     </head>
+     <body>
+        <h1>Factorial Finder App </h1>
+        <form onsubmit="find()">
+             <input type="number" id="num"   placeholder ="enter integer"
+             <br/><br/>
+             <input type="submit"  value="M1"/>
+             <input type="submit"  value="M2"/>
+             <input type="submit"  value="M3"/>
+        </form>
+        <h2 id="msg"></h2>
+ 
+        <script>
+               function find()
+               {
+                   event.preventDefault();
+                   let num = document.getElementById("num");
+                   let btn = document.activeElement.value;
+                   let msg = document.getElementById("msg");
+
+                   if(num.value==="")
+                    {
+                       alert("Please enter number");
+                       msg.innerHTML = "";
+                       num.focus();
+                       return;
+                   }
+                    let n =parseInt(num.value);
+   
+                    if(btn === "M1")
+                    {
+                     let i=1;
+                     let f =1;
+                     while(i<=n)
+                     {
+                        f=f*i;
+                        i++;
+                     }
+                     msg.innerHTML = "M1 -->" +f;
+                 }
+                   else if(btn === "M2")
+                  {
+                      let i =1;
+                      let f =1;
+                      do
+                      {
+                        f = f*i;
+                        i++;
+                      }while(i<=n);
+                       msg.innerHTML = "M2 -->" +f;
+                   }
+                     else if (btn === "M3")
+                      { 
+                        let f =1;
+
+                        for(i=1;i<=n;i++)
+                        f = f*i;
+                      }msg.innerHTML = "M3 -->" +f;
+                  }
+           </script>
+         </body>
+  </html>
+
+                     
+
+                           
+
+                       
